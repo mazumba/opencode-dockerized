@@ -8,7 +8,7 @@ services:
         USER_UID: ${USER_UID:?USER_UID is not set. Run via make commands}
         USER_GID: ${USER_GID:?USER_GID is not set. Run via make commands}
         OPENCODE_VERSION: ${OPENCODE_VERSION:-2.4.1}
-        OH_MY_OPENCODE_SLIM_VERSION: ${OH_MY_OPENCODE_SLIM_VERSION:-3.0.8}
+        OH_MY_OPENCODE_SLIM_VERSION: ${OH_MY_OPENCODE_SLIM_VERSION:-3.0.9}
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
       - ./.opencode/config:/home/opencode/.config/opencode

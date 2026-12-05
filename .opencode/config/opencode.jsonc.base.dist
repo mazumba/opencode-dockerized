@@ -41,7 +41,7 @@
   // Pinned: an unpinned entry makes OpenCode fetch the latest Slim at startup. Keep in sync with
   // OH_MY_OPENCODE_SLIM_VERSION (compose.yml), which only pins the build-time installer.
   "plugin": [
-    "oh-my-opencode-slim@3.0.8"
+    "oh-my-opencode-slim@3.0.9"
   ],
   "lsp": true
 }
